@@ -23,3 +23,7 @@ Model o‘qitiş va baholaş bosqiçi hali yöq: daftar ma’lumotni tuşunişda
 ## Oçiş
 
 Daftar boşidagi «Open in Colab» tugmasi orqali Colab’da oçiladi. `Train.csv` Colab’ga yuklanişi kerak (daftar uni `/content/Train.csv` yölidan öqiydi).
+
+## Yangi loyihalar
+
+Bu repo 2024-yildagi kurs işi, uzoq vaqt yangilanmagan. Hozirgi loyihalarim: [profil sahifasi](https://github.com/INSHAAALLAHPROGRAMMIST) va [asqotar.uz](https://asqotar.uz).
